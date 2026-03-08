@@ -1,0 +1,238 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  transition: background 0.4s ease, box-shadow 0.4s ease;
+  background: transparent;
+}
+
+.header.scrolled {
+  background: rgba(53, 66, 106, 0.97);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 2px 24px rgba(0,0,0,0.2);
+}
+
+.inner {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+.logoMark {
+  width: 36px;
+  height: 36px;
+  background: var(--white);
+  color: var(--navy);
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 20px;
+}
+.logoText {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  color: var(--white);
+  text-transform: uppercase;
+}
+.logoAccent {
+  color: var(--periwinkle);
+}
+
+/* Desktop Nav */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
+.navLink {
+  padding: 8px 14px;
+  font-family: var(--font-display);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: rgba(255,255,255,0.85);
+  border-radius: 4px;
+  transition: color 0.2s, background 0.2s;
+  background: none;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.navLink:hover {
+  color: var(--white);
+  background: rgba(255,255,255,0.08);
+}
+.navCta {
+  background: rgba(255,255,255,0.15);
+  color: var(--white);
+  border: 1px solid rgba(255,255,255,0.3);
+  margin-left: 8px;
+}
+.navCta:hover {
+  background: var(--white);
+  color: var(--navy);
+}
+
+/* Dropdown */
+.dropWrap {
+  position: relative;
+}
+.dropTrigger {
+  cursor: pointer;
+}
+.dropTrigger svg {
+  transition: transform 0.25s;
+}
+.chevronOpen {
+  transform: rotate(180deg);
+}
+.dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: -20px;
+  min-width: 380px;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 16px 48px rgba(53,66,106,0.22);
+  padding: 20px;
+  animation: fadeDown 0.2s ease;
+  border: 1px solid var(--pale);
+}
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.dropLabel {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--pale);
+}
+.dropGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.dropItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  transition: background 0.2s;
+  cursor: pointer;
+}
+.dropItem:hover {
+  background: var(--light-bg);
+}
+.dropItem:hover .dropArrow {
+  opacity: 1;
+  transform: translateX(2px);
+}
+.dropDot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.dropName {
+  display: block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--navy);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+.dropSub {
+  display: block;
+  font-size: 12px;
+  color: var(--slate);
+  margin-top: 1px;
+}
+.dropArrow {
+  margin-left: auto;
+  color: var(--slate);
+  opacity: 0;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+/* Mobile */
+.hamburger {
+  display: none;
+  margin-left: auto;
+  background: none;
+  color: var(--white);
+  padding: 6px;
+}
+.mobileMenu {
+  background: var(--navy);
+  padding: 16px 0 24px;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+.mobileLink {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  color: rgba(255,255,255,0.85);
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  transition: color 0.2s, background 0.2s;
+}
+.mobileLink:hover {
+  color: var(--white);
+  background: rgba(255,255,255,0.06);
+}
+.mobileBrandsLabel {
+  font-family: var(--font-display);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  padding: 14px 24px 6px;
+}
+
+@media (max-width: 900px) {
+  .nav { display: none; }
+  .hamburger { display: flex; }
+}
+
+.logoImg {
+  height: 36px;
+  width: auto;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}

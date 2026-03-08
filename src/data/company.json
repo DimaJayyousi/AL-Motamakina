@@ -1,0 +1,129 @@
+{
+  "name": "AL Motamakina",
+  "nameAr": "المتمكنة",
+  "tagline": "Engineering Solutions You Can Trust",
+  "description": "AL Motamakina is your trusted partner for world-class industrial compressed air, vacuum, power and ventilation solutions. We represent the finest global brands, delivering expert consultation, installation, and lifetime support across the region.",
+  "logo": "/motamakina-logo-removebg-preview.png",
+  "logoColor": "#3D2314",
+  "stats": [
+    { "value": "7+", "label": "Global Brands" },
+    { "value": "20+", "label": "Years in Industry" },
+    { "value": "450+", "label": "Clients Served" },
+    { "value": "24/7", "label": "Support Available" }
+  ],
+  "about": {
+    "heading": "Who We Are",
+    "paragraph1": "AL Motamakina is a premier distributor and authorized service partner for several world's leading industrial equipment manufacturers. We have built our reputation on deep technical expertise, reliable supply chains, and a genuine commitment to our clients' success.",
+    "paragraph2": "Our team of certified engineers and technicians brings decades of hands-on experience to every project. We don't just sell equipment — we engineer complete systems, provide commissioning, operator training, and round-the-clock maintenance support to ensure maximum uptime and productivity for every client we serve.",
+    "teamImage": "./logo.jpeg"
+  },
+  "services": [
+  {
+    "icon": "Shield",
+    "title": "Preventive & Periodic Maintenance",
+    "description": "Scheduled preventive and periodic maintenance programs to keep your equipment running at peak performance and prevent unexpected failures."
+  },
+  {
+    "icon": "Wrench",
+    "title": "On-Site Technical Visits",
+    "description": "Our certified technicians come directly to your facility to diagnose, service, and support all equipment on location."
+  },
+  {
+    "icon": "BookOpen",
+    "title": "Annual Maintenance Contracts",
+    "description": "Flexible annual maintenance contracts tailored to your operations, giving you peace of mind and predictable service costs year-round."
+  },
+  {
+    "icon": "Settings",
+    "title": "Repairs & Complete Overhauls",
+    "description": "Full repair services and complete equipment overhauls carried out in our fully equipped engineering workshop by experienced technicians."
+  },
+  {
+    "icon": "Zap",
+    "title": "Genuine & Compatible Spare Parts",
+    "description": "Supply of genuine OEM and compatible spare parts for all equipment types — including brands we represent and other leading market brands."
+  },
+  {
+    "icon": "BarChart2",
+    "title": "Warranty & Technical Support",
+    "description": "Comprehensive warranty support and ongoing technical assistance to ensure the long-term performance and reliability of all equipment."
+  }
+],
+
+  "clients": [
+  {
+    "name": "Kasih Food",
+    "logo": "./images/kasih.png"
+  },
+  {
+    "name": "Hammoudeh Food",
+    "logo": "./images/Hammoudeh.png"
+  },
+  {
+    "name": "National Chlorine",
+    "logo": "./images/National_Chlorine.png"
+  },
+  {
+    "name": "Al Fanar Print & Press",
+    "logo": "./images/Al_Fanar.png"
+  },
+  {
+    "name": "FPS",
+    "logo": "./images/far.jpg"
+  },
+  {
+    "name": "Orbit Aluminium",
+    "logo": "./images/Orbit.jfif"
+  },
+  {
+    "name": "Tesla Jordan",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/Tesla_Motors.svg/200px-Tesla_Motors.svg.png"
+  },
+  {
+    "name": "Ayla Jordan",
+    "logo": "./images/ayla.png"
+  },
+  {
+    "name": "Marriott Dead Sea",
+    "logo": "./images/marriot.png"
+  },
+  {
+    "name": "Jerash Garments",
+    "logo": "./images/jarash.jfif"
+  },
+  {
+    "name": "VAPCO",
+    "logo": "./images/VAPCO.png"
+  },
+  {
+    "name": "Manaseer Industrial Complex",
+    "logo": "./images/Manaseer.png"
+  },
+  {
+    "name": "Canning Industry",
+    "logo": "./images/Canning.png"
+  },
+  {
+    "name": "Al Attar Medical & Agricultural Products",
+    "logo": "./images/attar.png"
+  },
+  {
+    "name": "CEGCO",
+    "logo": "https://cegco.com.jo/images/logo.png"
+  },
+  {
+    "name": "Nebras Power IPP4",
+    "logo": "./images/Nebras.png"
+  },
+  {
+    "name": "Sana Pharma",
+    "logo": "./images/pharma.png"
+  }
+],
+  "contact": {
+    "address": "Jordan , Amman",
+    "phone": "00962 64751117",
+    "email": "info@almotamakina.com",
+    "hours": "Sun – Thu: 8:00 AM – 5:00 PM"
+  }
+}

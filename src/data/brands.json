@@ -1,0 +1,372 @@
+[
+  {
+    "id": "compair",
+    "name": "CompAir",
+    "slug": "compair",
+    "tagline": "The Power of Reliability",
+    "brief": "CompAir is a world-leading manufacturer of compressed air and gas solutions. As our flagship brand, CompAir delivers the most comprehensive range of compressors, dryers, and systems for every industrial application — from small workshops to large-scale production facilities.",
+    "heroImage": "./brands/header_compair.png",
+    "logo": "./brands/compair.png",
+    "logoFallbackText": "CompAir",
+    "color": "#005A9C",
+    "isFeatured": true,
+    "productCategories": [
+      {
+        "id": "ca-rotary-screw",
+        "name": "Rotary Screw Compressors",
+        "image": "/brands/compair/rotay.png",
+        "brief": "Industry-leading rotary screw compressors delivering maximum efficiency and reliability across all pressure and flow requirements.",
+        "features": ["Variable Speed Drive", "Oil-free & lubricated", "IE4 motor efficiency", "SmartAir controller"],
+        "slug": "rotary-screw-compressors"
+      },
+      {
+        "id": "ca-oilfree",
+        "name": "Oil-Free Compressors",
+        "image": "/brands/compair/oilfree.png",
+        "brief": "ISO 8573-1 Class 0 certified oil-free compressors for food, pharmaceutical, electronics and critical manufacturing processes.",
+        "features": ["Class 0 certified", "Two-stage compression", "Water-injected option", "Zero contamination risk"],
+        "slug": "oil-free-compressors"
+      },
+      {
+        "id": "ca-portable",
+        "name": "Portable Compressors",
+        "image": "/brands/compair/portable.png",
+        "brief": "Robust portable diesel compressors built for construction, rental, mining and field service operations.",
+        "features": ["Diesel driven", "Wide CFM range", "Tier 4 compliant", "Rugged construction"],
+        "slug": "portable-compressors"
+      },
+      {
+        "id": "ca-treatment",
+        "name": "Air Treatment",
+        "image": "/brands/compair/airtreatement.png",
+        "brief": "Complete compressed air purification — refrigerant dryers, desiccant dryers, filters and condensate management.",
+        "features": ["+3°C pressure dew point", "Activated carbon filters", "Zero-loss drains", "ISO 8573 compliant"],
+        "slug": "air-treatment"
+      }
+    ]
+  },
+  {
+    "id": "elmo-rietschle",
+    "name": "Elmo Rietschle",
+    "slug": "elmo-rietschle",
+    "tagline": "Vacuum & Pressure Expertise",
+    "brief": "Elmo Rietschle is a global leader in vacuum and pressure technology, offering a comprehensive range of pumps and blowers for virtually every industrial application requiring reliable gas handling.",
+    "heroImage": "/brands/elmoheader.png",
+    "logo": "/brands/elmo.png",
+    "logoFallbackText": "Elmo Rietschle",
+    "color": "#5B2D8E",
+    "isFeatured": false,
+    "productCategories": [
+      {
+        "id": "er-vacuum-pumps",
+        "name": "Vacuum Pumps",
+        "image": "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+        "brief": "Rotary vane, liquid ring, dry screw and claw vacuum pumps covering the full vacuum spectrum.",
+        "features": ["Deep vacuum range", "Oil-free versions", "Compact footprint", "Long service life"],
+        "slug": "vacuum-pumps"
+      },
+      {
+        "id": "er-blowers",
+        "name": "Blowers",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+        "brief": "Side channel and regenerative blowers for pneumatic conveying, aeration and industrial vacuum systems.",
+        "features": ["Low noise", "Oil-free operation", "High flow rates", "Compact design"],
+        "slug": "blowers"
+      },
+      {
+        "id": "er-pressure-pumps",
+        "name": "Pressure Pumps",
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+        "brief": "Robust pressure pumps for positive pressure applications in packaging, printing and industrial processes.",
+        "features": ["Continuous duty", "Low maintenance", "Multiple stages", "ATEX options"],
+        "slug": "pressure-pumps"
+      },
+      {
+        "id": "er-central-systems",
+        "name": "Central Vacuum Systems",
+        "image": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80",
+        "brief": "Centralized vacuum solutions delivering consistent vacuum across multiple process points.",
+        "features": ["Redundant design", "Energy efficient", "Smart controls", "Scalable capacity"],
+        "slug": "central-vacuum-systems"
+      },
+      {
+        "id": "er-medical",
+        "name": "Medical Vacuum",
+        "image": "https://images.unsplash.com/photo-1581093196277-9f608bb3b511?w=800&q=80",
+        "brief": "Medical-grade vacuum and pressure systems for hospitals, dental and laboratory environments.",
+        "features": ["ISO 13485", "Oil-free certified", "Silent operation", "HTM 02-01 compliant"],
+        "slug": "medical-vacuum"
+      }
+    ]
+  },
+  {
+    "id": "belliss-morcom",
+    "name": "Belliss & Morcom",
+    "slug": "belliss-morcom",
+    "tagline": "Reciprocating Excellence Since 1898",
+    "brief": "With over 125 years of engineering heritage, Belliss & Morcom designs and manufactures premium reciprocating compressors trusted in oil & gas, petrochemical, and critical process industries worldwide.",
+    "heroImage": "/brands/3header.png",
+    "logo": "/brands/belliss.png",
+    "logoFallbackText": "Belliss & Morcom",
+    "color": "#8B1A1A",
+    "isFeatured": false,
+    "productCategories": [
+      {
+        "id": "bm-process-gas",
+        "name": "Process Gas Compressors",
+        "image": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?w=800&q=80",
+        "brief": "Custom-engineered reciprocating compressors for hydrocarbon processing, refining and petrochemical plants.",
+        "features": ["API 618 compliant", "Multi-stage design", "High pressure", "Custom engineering"],
+        "slug": "process-gas-compressors"
+      },
+      {
+        "id": "bm-oilfree-recip",
+        "name": "Oil-Free Reciprocating",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+        "brief": "Piston compressors with Labyrinth sealing technology delivering 100% contamination-free compression.",
+        "features": ["Labyrinth sealing", "Zero oil carryover", "Food & pharma grade", "High reliability"],
+        "slug": "oil-free-reciprocating"
+      },
+      {
+        "id": "bm-high-pressure",
+        "name": "High Pressure Compressors",
+        "image": "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+        "brief": "Specialized high-pressure reciprocating units for gas storage, CNG, and high-pressure industrial processes.",
+        "features": ["Up to 700 bar", "CNG applications", "Gas storage", "Safety certified"],
+        "slug": "high-pressure-compressors"
+      },
+      {
+        "id": "bm-marine",
+        "name": "Marine & Offshore",
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+        "brief": "Certified marine compressors for shipboard air, gas handling and offshore platform applications.",
+        "features": ["DNV / ABS certified", "Corrosion resistant", "Compact skid mount", "Low vibration"],
+        "slug": "marine-offshore"
+      },
+      {
+        "id": "bm-service",
+        "name": "Aftermarket & Parts",
+        "image": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80",
+        "brief": "Genuine OEM parts, overhaul kits, and field service for all Belliss & Morcom compressor models.",
+        "features": ["Genuine OEM parts", "Overhaul kits", "Field service", "Performance upgrades"],
+        "slug": "aftermarket-parts"
+      }
+    ]
+  },
+  {
+    "id": "friulair",
+    "name": "Friulair",
+    "slug": "friulair",
+    "tagline": "Italian Precision in Air Treatment",
+    "brief": "Friulair is an Italian specialist in compressed air treatment, manufacturing premium refrigerant and desiccant dryers, filters, and condensate management systems trusted by demanding industries globally.",
+    "heroImage": "/brands/4header.png",
+    "logo": "/brands/friulair.png",
+    "logoFallbackText": "Friulair",
+    "color": "#006400",
+    "isFeatured": false,
+    "productCategories": [
+      {
+        "id": "fr-refrigerant-dryers",
+        "name": "Refrigerant Dryers",
+        "image": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80",
+        "brief": "High-efficiency refrigerant compressed air dryers delivering consistent +3°C pressure dew point across all flow rates.",
+        "features": ["R513A eco refrigerant", "+3°C dew point", "ALU-DRY exchanger", "RS485 / Industry 4.0"],
+        "slug": "refrigerant-dryers"
+      },
+      {
+        "id": "fr-desiccant-dryers",
+        "name": "Desiccant Dryers",
+        "image": "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+        "brief": "Heatless and heated desiccant dryers achieving dew points down to -70°C for critical applications.",
+        "features": ["Down to -70°C PDP", "Heatless & heated", "Dew point control", "Low purge loss"],
+        "slug": "desiccant-dryers"
+      },
+      {
+        "id": "fr-filters",
+        "name": "Compressed Air Filters",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+        "brief": "Multi-stage filter assemblies removing oil, water, dust and microorganisms to meet ISO 8573 quality classes.",
+        "features": ["ISO 8573 compliant", "Coalescing filters", "Activated carbon", "Low pressure drop"],
+        "slug": "filters"
+      },
+      {
+        "id": "fr-condensate",
+        "name": "Condensate Management",
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+        "brief": "Zero-loss electronic drains and oil-water separators for responsible condensate handling.",
+        "features": ["Zero air loss", "Electronic drain", "Oil-water separator", "ECO-friendly"],
+        "slug": "condensate-management"
+      },
+      {
+        "id": "fr-nitrogen",
+        "name": "Nitrogen Generators",
+        "image": "https://images.unsplash.com/photo-1581093196277-9f608bb3b511?w=800&q=80",
+        "brief": "On-site PSA nitrogen generators producing high-purity nitrogen from compressed air on demand.",
+        "features": ["Up to 99.999% purity", "PSA technology", "On-demand generation", "Low operating cost"],
+        "slug": "nitrogen-generators"
+      }
+    ]
+  },
+  {
+    "id": "pedro-gil",
+    "name": "Pedro Gil",
+    "slug": "pedro-gil",
+    "tagline": "Spanish Engineering Excellence",
+    "brief": "Pedro Gil is a renowned Spanish manufacturer of industrial centrifugal fans, blowers, and ventilation systems, delivering robust and energy-efficient airflow solutions for demanding industrial environments.",
+    "heroImage": "/brands/5header.png",
+    "logo": "/brands/gil.png",
+    "logoFallbackText": "Pedro Gil",
+    "color": "#B8860B",
+    "isFeatured": false,
+    "productCategories": [
+      {
+        "id": "pg-centrifugal-fans",
+        "name": "Centrifugal Fans",
+        "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=80",
+        "brief": "Industrial centrifugal fans for ventilation, exhaust, fume extraction and process air handling in all industries.",
+        "features": ["High efficiency impellers", "ATEX versions", "Custom materials", "Wide flow range"],
+        "slug": "centrifugal-fans"
+      },
+      {
+        "id": "pg-axial-fans",
+        "name": "Axial Fans",
+        "image": "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+        "brief": "High-performance axial fans for cooling towers, heat exchangers, tunnel ventilation and HVAC applications.",
+        "features": ["Variable pitch", "Low noise design", "Corrosion resistant", "High flow capacity"],
+        "slug": "axial-fans"
+      },
+      {
+        "id": "pg-blowers",
+        "name": "Industrial Blowers",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+        "brief": "Roots and turbine blowers for pneumatic conveying, aeration, and positive pressure process applications.",
+        "features": ["Positive displacement", "Wastewater aeration", "Dust conveying", "Heavy duty build"],
+        "slug": "industrial-blowers"
+      },
+      {
+        "id": "pg-ventilation",
+        "name": "Ventilation Systems",
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+        "brief": "Complete industrial ventilation system design and supply for tunnels, mines, factories and warehouses.",
+        "features": ["System design", "Smoke extraction", "Jet fans", "BMS integration"],
+        "slug": "ventilation-systems"
+      },
+      {
+        "id": "pg-custom",
+        "name": "Custom Fan Solutions",
+        "image": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80",
+        "brief": "Bespoke fan and blower engineering for unique process conditions including high temperature, corrosive and explosive atmospheres.",
+        "features": ["High temperature up to 600°C", "Corrosion-resistant alloys", "ATEX rated", "Special coatings"],
+        "slug": "custom-fan-solutions"
+      }
+    ]
+  },
+  {
+    "id": "fst-air-pipe",
+    "name": "FST Air Pipe",
+    "slug": "fst-air-pipe",
+    "tagline": "The Complete Piping Solution",
+    "brief": "FST Air Pipe provides premium aluminium compressed air piping systems designed for fast installation, leak-free performance, and superior flow efficiency in industrial compressed air distribution networks.",
+    "heroImage": "/brands/6header.png",
+    "logo": "/brands/fst.png",
+    "logoFallbackText": "FST Air Pipe",
+    "color": "#007B8A",
+    "isFeatured": false,
+    "productCategories": [
+      {
+        "id": "fst-aluminium-pipe",
+        "name": "Aluminium Pipe Systems",
+        "image": "https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?w=800&q=80",
+        "brief": "Modular push-to-connect aluminium piping for compressed air, nitrogen, vacuum and inert gas distribution.",
+        "features": ["Push-to-connect", "Leak-free joints", "Corrosion resistant", "Quick installation"],
+        "slug": "aluminium-pipe-systems"
+      },
+      {
+        "id": "fst-fittings",
+        "name": "Fittings & Connectors",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+        "brief": "Complete range of elbows, tees, reducers and end caps compatible with the FST modular pipe system.",
+        "features": ["Full range of angles", "Pressure rated", "Tool-free assembly", "Reusable components"],
+        "slug": "fittings-connectors"
+      },
+      {
+        "id": "fst-accessories",
+        "name": "System Accessories",
+        "image": "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+        "brief": "Mounting brackets, supports, outlet points and system accessories for a complete installation.",
+        "features": ["Wall mounting kits", "Drop legs", "Quick outlets", "Pressure gauges"],
+        "slug": "system-accessories"
+      },
+      {
+        "id": "fst-large-diameter",
+        "name": "Large Diameter Systems",
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+        "brief": "Large-bore aluminium pipe systems for high-flow main distribution headers in large industrial facilities.",
+        "features": ["Up to 168mm bore", "Low pressure drop", "Ring main design", "High flow capacity"],
+        "slug": "large-diameter-systems"
+      },
+      {
+        "id": "fst-special-gas",
+        "name": "Special Gas Piping",
+        "image": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80",
+        "brief": "Dedicated piping solutions for nitrogen, CO₂, vacuum and other industrial gas distribution applications.",
+        "features": ["Multi-gas compatible", "Color coded", "High purity", "ATEX options"],
+        "slug": "special-gas-piping"
+      }
+    ]
+  },
+  {
+    "id": "tmg-power",
+    "name": "TMG Power",
+    "slug": "tmg-power",
+    "tagline": "Reliable Power Generation",
+    "brief": "TMG Power specializes in the design and manufacture of industrial diesel and gas generators, providing dependable standby and prime power solutions for facilities that cannot afford downtime.",
+    "heroImage": "/brands/7header.png",
+    "logo": "/brands/tmg.png",
+    "logoFallbackText": "TMG Power",
+    "color": "#CC2200",
+    "isFeatured": false,
+    "productCategories": [
+      {
+        "id": "tmg-diesel-gen",
+        "name": "Diesel Generators",
+        "image": "https://images.unsplash.com/photo-1581093196277-9f608bb3b511?w=800&q=80",
+        "brief": "Industrial diesel generating sets from 10 to 3,000 kVA for standby, prime and continuous power applications.",
+        "features": ["10–3000 kVA range", "Tier 4 / Stage V", "Auto start control", "Deep sea controller"],
+        "slug": "diesel-generators"
+      },
+      {
+        "id": "tmg-gas-gen",
+        "name": "Gas Generators",
+        "image": "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&q=80",
+        "brief": "Natural gas and LPG generating sets for cost-effective prime power and combined heat and power (CHP) applications.",
+        "features": ["Natural gas / LPG", "CHP ready", "Low emissions", "Remote monitoring"],
+        "slug": "gas-generators"
+      },
+      {
+        "id": "tmg-containerized",
+        "name": "Containerized Generators",
+        "image": "https://images.unsplash.com/photo-1567789884554-0b844b597180?w=800&q=80",
+        "brief": "Weather-proof containerized generator packages for outdoor installation and rapid deployment to remote sites.",
+        "features": ["Sound attenuated", "All-weather rated", "Plug and play", "Custom configurations"],
+        "slug": "containerized-generators"
+      },
+      {
+        "id": "tmg-ats",
+        "name": "ATS & Control Panels",
+        "image": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=800&q=80",
+        "brief": "Automatic Transfer Switches, synchronization panels and AMF systems for seamless power management.",
+        "features": ["Automatic transfer", "Paralleling capability", "SCADA compatible", "Customizable"],
+        "slug": "ats-control-panels"
+      },
+      {
+        "id": "tmg-rental",
+        "name": "Generator Rental",
+        "image": "https://images.unsplash.com/photo-1621905251918-48416bd8575a?w=800&q=80",
+        "brief": "Short and long-term generator rental for events, construction, planned maintenance and emergency backup.",
+        "features": ["Rapid deployment", "Fuel management", "24/7 support", "All sizes available"],
+        "slug": "generator-rental"
+      }
+    ]
+  }
+]
